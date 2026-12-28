@@ -63,10 +63,10 @@ const musicSettings = {
 // Add or remove blocks { ... } to show more or fewer photos.
 // If a file is missing, a cute placeholder is shown instead.
 const birthdayPhotos = [
-  { src: "images/photo1.jpg", caption: "One of my favorite memories." },
-  { src: "images/photo2.jpg", caption: "A moment worth remembering." },
-  { src: "images/photo3.jpg", caption: "Us being us." },
-  { src: "images/photo4.jpg", caption: "My favorite picture of us." }
+  { src: "images/photo1.jpg.jpeg", caption: "One of my favorite memories." },
+  { src: "images/photo2.jpg.jpeg", caption: "A moment worth remembering." },
+  { src: "images/photo3.jpg.jpeg", caption: "Us being us." },
+  { src: "images/photo4.jpg.jpeg", caption: "My favorite picture of us." }
 ];
 
 // ----- Little notes on the second tab of "Our Little World" -----
